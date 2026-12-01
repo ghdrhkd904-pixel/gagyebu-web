@@ -1,0 +1,11 @@
+# 실제 가계 자료(카드 내역·엑셀·백업) — 절대 커밋 금지
+data/
+reference/
+*.xlsx
+*.xls
+*.json.bak
+node_modules/
+dist/
+dist-single/
+screenshots/
+.claude/settings.local.json
